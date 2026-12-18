@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科技新闻日报 - 2026年12月18日 星期五</title>
+  <link rel="stylesheet" href="../assets/style.css?v=1797566387085">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- 左侧边栏 -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <a href="../index.html" class="logo">
+          <span class="logo-icon">📰</span>
+          <span class="logo-text">科技日报</span>
+        </a>
+        <p class="logo-sub">AI · 科技 · 财经</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="../index.html" class="nav-item active">
+          <span>📅</span> 今日新闻
+        </a>
+        <a href="../archive.html" class="nav-item">
+          <span>📁</span> 往期归档
+        </a>
+      </nav>
+
+      <div class="sidebar-archive">
+        <h4>最近七天</h4>
+        <ul class="sidebar-date-list"><li><a href="2026-12-17.html">12月17日 星期四</a></li><li><a href="2026-12-16.html">12月16日 星期三</a></li><li><a href="2026-12-15.html">12月15日 星期二</a></li><li><a href="2026-12-14.html">12月14日 星期一</a></li><li><a href="2026-12-13.html">12月13日 星期日</a></li><li><a href="2026-12-12.html">12月12日 星期六</a></li><li><a href="2026-12-11.html">12月11日 星期五</a></li></ul>
+      </div>
+
+      <footer class="sidebar-footer">
+        <p>每日 8:00 自动更新</p>
+      </footer>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+      <header class="page-header">
+        <h1>科技新闻日报</h1>
+        <p class="page-date">2026年12月18日 星期五</p>
+      </header>
+
+      <!-- 搜索栏 -->
+      <div class="search-bar-wrapper">
+        <div class="search-bar">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="搜索新闻标题或关键词..."
+            autocomplete="off"
+          />
+          <button id="searchClear" class="search-clear" style="display:none">✕</button>
+        </div>
+        <div id="searchResults" class="search-results" style="display:none"></div>
+      </div>
+
+      <!-- 分类导航 -->
+      <div class="category-nav" id="categoryNav">
+        
+      <button class="cat-nav-btn active"
+              data-category="all"
+              onclick="filterCategory('all')">
+        <span class="cat-emoji">📋</span>
+        <span>全部</span>
+        <span class="cat-count">50</span>
+      </button>
+    
+      <button class="cat-nav-btn "
+              data-category="ai"
+              onclick="filterCategory('ai')">
+        <span class="cat-emoji">🤖</span>
+        <span>AI</span>
+        <span class="cat-count">23</span>
+      </button>
+    
+      <button class="cat-nav-btn "
+              data-category="tech"
+              onclick="filterCategory('tech')">
+        <span class="cat-emoji">💻</span>
+        <span>科技</span>
+        <span class="cat-count">25</span>
+      </button>
+    
+      <button class="cat-nav-btn "
+              data-category="finance"
+              onclick="filterCategory('finance')">
+        <span class="cat-emoji">📈</span>
+        <span>财经</span>
+        <span class="cat-count">2</span>
+      </button>
+    
+      <button class="cat-nav-btn "
+              data-category="car"
+              onclick="filterCategory('car')">
+        <span class="cat-emoji">🚗</span>
+        <span>汽车</span>
+        <span class="cat-count">0</span>
+      </button>
+    
+      </div>
+
+      <!-- 统计条 -->
+      <div class="stats-bar" id="statsBar">
+        <span>共 <strong>50</strong> 条新闻</span>
+        <span class="stats-sources">来源: 爱范儿 · 少数派 · 蓝点网</span>
+      </div>
+
+      <!-- 新闻列表 -->
+      <div class="news-list" id="newsList">
+        
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">2026 年度单词：AI 时代，我们更需要「能动性」</a>
+        </h3>
+        <p class="card-desc">Use agents. Have agency.
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台</a>
+        </h3>
+        <p class="card-desc">一个既懂你审美，又懂你需求的 AI 工作台
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录</a>
+        </h3>
+        <p class="card-desc">· 《GTA VI》成为美国历史上首发规模最大的游戏
+· 保时捷 CEO：911 永远不会推出纯电版
+· 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701692?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来</a>
+        </h3>
+        <p class="card-desc">接下来哈苏大概率会补齐定焦大三元 E 系列镜头；而尚未榨干的性能或许意味着下一代机身的连拍、对焦性能会再进一步。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">为什么模型总在「大智」与「大傻」之间反复横跳？</a>
+        </h3>
+        <p class="card-desc">天才与疯子只有一线之隔
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">当一首 AI 神曲有了「真人版」…</a>
+        </h3>
+        <p class="card-desc">AI 音乐在重新发明「歌手」
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻</a>
+        </h3>
+        <p class="card-desc">真·抢显卡
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」</a>
+        </h3>
+        <p class="card-desc">拆掉「数据围墙」，具身智能才算走出手工作坊
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702117?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">民航局回应充电宝新规，我们的充电宝还能上飞机吗？| 附选购攻略</a>
+        </h3>
+        <p class="card-desc">归根结底，都是前人把路走窄了
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键</a>
+        </h3>
+        <p class="card-desc">· 新国标充电宝卖到四五百元、民航局回应将预留过渡期
+· 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款
+· 百度回应文心智能体平台停运：相关能力已并入「百度一镜」
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">刚刚，Gemini 又发新模型，但这次不敢给你用</a>
+        </h3>
+        <p class="card-desc">当「强到不能公开」成为 AI 厂商的新营销话术
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南</a>
+        </h3>
+        <p class="card-desc">你今日睇咗未？
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="finance">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eeab018;color:#5eeab0">📈 财经</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1702212?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">9.99 万元起！第三代秦 PLUS EV 上市，比亚迪想撕掉「网约车」标签</a>
+        </h3>
+        <p class="card-desc">除了便宜，秦 PLUS 还拿出了别的东西。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了</a>
+        </h3>
+        <p class="card-desc">AI 时代需要一朵安全云
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上</a>
+        </h3>
+        <p class="card-desc">依旧是视频生成 Top 1
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价</a>
+        </h3>
+        <p class="card-desc">· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常
+· 国行 Switch 将于 12 月 31 日停止维修
+· 问界新 M7 上市，增程版 28.98 万元起
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifa...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了</a>
+        </h3>
+        <p class="card-desc">AI 可以越来越复杂，但使用 AI 应该越来越简单。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月15日 星期二</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">28.98 万元起！问界 M7 又更新了，而且是大更新</a>
+        </h3>
+        <p class="card-desc">还是那辆 M7，但又不是那辆 M7。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月15日 星期二</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧</a>
+        </h3>
+        <p class="card-desc">终于来了！
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月15日 星期二</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">爱范儿</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了</a>
+        </h3>
+        <p class="card-desc">奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...</p>
+        <time class="card-time">2026年12月15日 星期二</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/120946" target="_blank" rel="noopener">11月音乐精选：听这6张专辑，开启新的缘分</a>
+        </h3>
+        <p class="card-desc">编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...查看全文...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/120954" target="_blank" rel="noopener">派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等</a>
+        </h3>
+        <p class="card-desc">Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。查看全文...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/99910" target="_blank" rel="noopener">你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧</a>
+        </h3>
+        <p class="card-desc">这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/120090" target="_blank" rel="noopener">淘宝开店两年多，我开始用 AI 打理自己的生意</a>
+        </h3>
+        <p class="card-desc">夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/120850" target="_blank" rel="noopener">趁着年底，我们把几款复古周边做成了盲盒</a>
+        </h3>
+        <p class="card-desc">如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...查看全文...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/120537" target="_blank" rel="noopener">日记 App 的文艺复兴：一本有触感、可以翻动的数字手账</a>
+        </h3>
+        <p class="card-desc">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/120876" target="_blank" rel="noopener">派早报：Google 发布决策模型 Gemini Decision 2 等</a>
+        </h3>
+        <p class="card-desc">字节跳动发布新款模型、微软推出多款小型 AI 模型等。查看全文...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/prime/story/post-quantum-migration-under-the-hood" target="_blank" rel="noopener">有关后量子加密，你值得了解的这些事</a>
+        </h3>
+        <p class="card-desc">在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文
+本文为会员文章，出自《...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/94969" target="_blank" rel="noopener">在寒冷的冬天，来一碗热乎乎的汤面吧</a>
+        </h3>
+        <p class="card-desc">希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">少数派</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://sspai.com/post/118379" target="_blank" rel="noopener">用好 AI 的第一步：折腾提示词之前，先搞懂数据安全</a>
+        </h3>
+        <p class="card-desc">用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文...</p>
+        <time class="card-time">2026年12月16日 星期三</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="finance">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eeab018;color:#5eeab0">📈 财经</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156150.html" target="_blank" rel="noopener">欧盟宣布接受阿里速卖通(AliExpress)整改方案 此前阿里被罚款5.5亿欧元</a>
+        </h3>
+        <p class="card-desc">#行业资讯 欧盟宣布接受阿里速卖通提交的整改方案，此前速卖通因违反数字服务法案，被欧盟罚款 5.5 亿欧元约合人民币 42.48 亿元。根据整改措施，速卖通将投入充足的人力资源识别平台上的违法商品、执行商家处罚政策、防止违规商家反复上架违规...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156149.html" target="_blank" rel="noopener">自托管相册服务Immich发布3.4.3安全更新 上传特制文件可能触发远程代码执行</a>
+        </h3>
+        <p class="card-desc">#软件资讯 开源自托管照片库应用 Immich 发布 3.4.3 安全更新修复远程代码执行漏洞。Immich 也使用 ExifTool 读取照片和视频的元数据，漏洞位于 ExifTool 组件中。攻击者可以上传特制恶意照片触发漏洞，严重时可...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156148.html" target="_blank" rel="noopener">越来越多的OEM使用回收内存：预计明年会有5000万台新手机使用翻新芯片</a>
+        </h3>
+        <p class="card-desc">#手机数码 每 20 台新出售的智能手机里，就有 1 台使用回收并翻新的内存和存储芯片。市场研究机构 Counterpoint Research 称，2027 年全球约有 5000 万台新智能手机采用回收的存储芯片。使用回收芯片并非从明年开...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156147.html" target="_blank" rel="noopener">百度文心智能体平台将在12月31日停服 用户需提前备份和提现</a>
+        </h3>
+        <p class="card-desc">#网站应用 百度宣布关停文心智能体平台，该平台将在 12 月 31 日 0 时起关停，所有智能体和工作流都将无法使用。使用文心智能体平台的用户，应当尽早备份自己的智能体、工作流、数据和知识库等。依赖文心智能体平台处理业务或向用户提供服务的开...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156146.html" target="_blank" rel="noopener">A社推出Claude快捷登录功能 可一键登录其他网站和应用 但...你敢用吗？</a>
+        </h3>
+        <p class="card-desc">#人工智能 A 社推出 Claude 快捷登录功能，方便 Claude 用户快捷登录其他网站或应用，但... 你敢用吗？快捷登录确实非常方便，无需单独在网站注册、收验证码、设置密码等。风险在于若上游账号被封，用户可能就无法登录了，到时候还得...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156145.html" target="_blank" rel="noopener">谷歌继续加强反爬虫策略：未登录用户只能查看3页搜索结果 之后必须登录</a>
+        </h3>
+        <p class="card-desc">#行业资讯 谷歌搜索继续加强反 AI 和反爬虫滥用：未登录用户只能查看关键词搜索结果前 3 页。若用户想要查看第 4 页及之后的搜索结果，必须先登录账户，不过具体能看几页也取决于谷歌服务器的风控。此前谷歌也加密搜索结果中的链接，使用 /go...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156144.html" target="_blank" rel="noopener">经过用户反馈后谷歌改变计划 Gmail邮箱保留第三方地址发送邮件功能</a>
+        </h3>
+        <p class="card-desc">#软件资讯 经过用户反馈后谷歌改变计划，Gmail 邮箱保留第三方地址发送邮件功能。谷歌原定于 2027 年 1 月停用第三方地址发信功能，在很多用户反对后现在谷歌决定保留功能。此前已经配置过该功能的用户无需调整设置，以前的设置将继续工作。...</p>
+        <time class="card-time">2026年12月18日 星期五</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156143.html" target="_blank" rel="noopener">iOS摄像头漏洞细节公开：用户点击不允许应用调用摄像头 但应用仍可获得画面</a>
+        </h3>
+        <p class="card-desc">#安全资讯 安全研究员公布苹果摄像头权限绕过漏洞，即使用户拒绝应用的摄像头调用申请，应用也能继续获得摄像头画面且不显示指示器。该漏洞影响 iPhone、iPad、Mac 和 Vision Pro 系列设备。苹果已经在 10 月 26 日发布...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156142.html" target="_blank" rel="noopener">Linux Kernel Dirty Wrap提权漏洞利用代码已公开 普通用户可提权至root</a>
+        </h3>
+        <p class="card-desc">#安全资讯 Linux Kernel Dirty Wrap 本地提权漏洞曝光，相关利用程序已经公开，内核上游完成修复。该漏洞允许普通用户提权至 root，例如在 Docker 环境中，容器可以利用漏洞获得宿主机 root 权限。当前内核上游...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156141.html" target="_blank" rel="noopener">PHP团队将在今日22点发布新版本修复严重漏洞 涉及PHP 8.2到8.6版</a>
+        </h3>
+        <p class="card-desc">#软件资讯 PHP 团队将在今晚 10 点发布安全更新修复严重级别的漏洞，不过各位不要过于担心，默认安装不受漏洞影响。PHP 安全团队称，严重漏洞需要非默认配置或不常见的部署方式才能触发。此次漏洞涉及 PHP 全部受支持的版本，即 8.2 ...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156140.html" target="_blank" rel="noopener">Windows 11预览版扩展搜索功能 搜索框可以直接计算/转换单位/连接VPN</a>
+        </h3>
+        <p class="card-desc">#系统资讯 微软继续改进 Windows 11 搜索功能，预览版中的新搜索面板可以直接计算 / 转换单位 / 连接 VPN 等。例如用户可以在搜索界面输入需要计算的问题，搜索功能会直接给出结果，无需用户打开计算器。微软也在继续增加更多快捷操...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156139.html" target="_blank" rel="noopener">微软认输：经典版Outlook支持期限延长至2035年 不再强迫用户迁移至WebView版</a>
+        </h3>
+        <p class="card-desc">#软件资讯 微软认输：不再强迫用户迁移到基于 WebView2 的新版 Outlook。微软日前宣布将经典版 Outlook (基于 Win32 架构) 支持周期从 2029 年延长到 2035 年。同时微软宣布不再推进原定于 2027 年...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156138.html" target="_blank" rel="noopener">Claude频繁封号还不退款引起众怒 A社员工称治理滥用时误封部分正常账号</a>
+        </h3>
+        <p class="card-desc">#人工智能 Claude 频繁封号且不退款的行为引起众怒：A 社员工称近期加强治理滥用时误封部分正常账号。日前安全研究员法特希和 AI 博主 LEO 的 Claude 账号都被 A 社封禁。这两名用户发帖引起很多关注，于是 A 社员工介入处...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156137.html" target="_blank" rel="noopener">影子图书馆安娜的档案(Anna’s Archive)宣布停止运营 团队已失去服务器访问权</a>
+        </h3>
+        <p class="card-desc">#行业资讯 噩耗！知名影子图书馆安娜的档案服务器和捐款被查封，其数据曾被 A 社等多家 AI 公司下载用于训练模型。安娜的档案在最新公告中表示，团队已经失去大部分服务器的访问权，大部分捐款也无法访问。目前团队还有少量储蓄，计划用于长期保存现...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156136.html" target="_blank" rel="noopener">AI模型可以根据手指动作猜测手机PIN码 相关测试引起公共场合解锁手机的隐私关注</a>
+        </h3>
+        <p class="card-desc">#人工智能 手机屏幕不可见，AI 仍然可以根据用户输入动作猜测手机 PIN 码。Intelligence 团队发布测试视频，视频使用 MacBook 摄像头拍摄用户输入 PIN 码的动作，然后交给 AI 分析。GPT-6.3 Astra 在...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156015.html" target="_blank" rel="noopener">网易MuMu模拟器通报会员破解案：涉案人员已被警方抓获</a>
+        </h3>
+        <p class="card-desc">#行业资讯 制作网易 MuMu 模拟器会员破解工具，还在网上传播和销售？MuMu 团队发布通报：公司配合警方抓捕涉案人员曾某。网易称曾某于 10 月份通过某论坛获得 MuMu 模拟器相关破解文件，随后曾某制作适配多个系统版本的会员破解工具，...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="ai">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#c4b5fd18;color:#c4b5fd">🤖 AI</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156014.html" target="_blank" rel="noopener">阿里云估计都麻了！阿里云发公告提醒用户谨防盗刷 大概率是凭证泄露被刷AI模型</a>
+        </h3>
+        <p class="card-desc">#云计算 阿里云估计都麻了！阿里云发布公告提醒用户，提防凭证泄露引起的盗刷。虽然阿里云没提，但结合这段时间的情况，大概率是有不少用户 API 凭证泄露后被刷 AI 模型。以前阿里云 AK 凭证泄露最多只会导致服务器被黑，现在黑产团伙可以创建...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156013.html" target="_blank" rel="noopener">豆包工作上线4个月后日活突破1200万 飞书及豆包工作企业客户ARR合计超65亿元</a>
+        </h3>
+        <p class="card-desc">#行业资讯 豆包工作上线仅 4 个月日活跃用户就已经突破 1200 万名，在 11 月 18 日的日活为 800 万名。也就是在短短 1 个月内，豆包工作的日活就增加 400 万名，这个增长速度着实非常惊人。在 11 月 18 日腾讯还宣布...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156012.html" target="_blank" rel="noopener">GitLab发布紧急更新修复ExifTool严重漏洞 自托管版也必须立即升级</a>
+        </h3>
+        <p class="card-desc">#安全资讯 GitLab 发布紧急安全更新修复 ExifTool 组件的严重漏洞，攻击者可以上传恶意图像引起代码执行问题。目前 GitLab 云端版已经修复漏洞，自托管版 CE/EE 的开发者需要立即升级。如果从源码编译，则需要确认系统运行...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+
+    <article class="news-card" data-category="tech">
+      <div class="card-content">
+        <div class="card-meta">
+          <span class="category-tag" style="background:#5eead418;color:#5eead4">💻 科技</span>
+          <span class="source-tag">蓝点网</span>
+        </div>
+        <h3 class="card-title">
+          <a href="https://www.landian.news/archives/156011.html" target="_blank" rel="noopener">AMD披露多项显卡固件底层漏洞 但RX5000/6000因硬件限制无法修复</a>
+        </h3>
+        <p class="card-desc">#硬件设备 AMD 披露多款显卡 VBIOS 固件中存在的安全漏洞，不过 RX5000/6000 系列因技术问题无法修复。这些漏洞对家庭用户来说影响较低，因为需要本地或物理访问。至于为什么无法修复，AMD 称部分产品出厂后不具备更新相关固件...</p>
+        <time class="card-time">2026年12月17日 星期四</time>
+      </div>
+    </article>
+  
+      </div>
+
+      <!-- 搜索无结果 -->
+      <div class="empty-state" id="searchEmpty" style="display:none">
+        <div class="empty-icon">🔍</div>
+        <h3>未找到相关新闻</h3>
+        <p>试试其他关键词</p>
+      </div>
+
+      
+    </main>
+  </div>
+
+  <!-- 搜索浮层 -->
+  <div id="searchOverlay" class="search-overlay" style="display:none"></div>
+
+  <script>
+    // ===== 分类筛选 =====
+    function filterCategory(cat) {
+      document.querySelectorAll('.cat-nav-btn').forEach(b => b.classList.remove('active'));
+      document.querySelector('[data-category="' + cat + '"]').classList.add('active');
+      document.querySelectorAll('.news-card').forEach(card => {
+        if (cat === 'all' || card.dataset.category === cat) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // ===== 搜索功能 =====
+    (function() {
+      var searchInput = document.getElementById('searchInput');
+      var searchClear = document.getElementById('searchClear');
+      var searchResults = document.getElementById('searchResults');
+      var searchOverlay = document.getElementById('searchOverlay');
+      var newsList = document.getElementById('newsList');
+      var categoryNav = document.getElementById('categoryNav');
+      var statsBar = document.getElementById('statsBar');
+      var searchEmpty = document.getElementById('searchEmpty');
+      var noNewsEmpty = document.getElementById('noNewsEmpty');
+
+      var allArticles = [];
+      var searchIndexLoaded = false;
+
+      // 加载搜索索引
+      var xhr = new XMLHttpRequest();
+      xhr.open('GET', '../assets/search-index.json', true);
+      xhr.onload = function() {
+        if (xhr.status === 200) {
+          try {
+            allArticles = JSON.parse(xhr.responseText);
+            searchIndexLoaded = true;
+          } catch(e) {}
+        }
+      };
+      xhr.send();
+
+      // 输入事件
+      var debounceTimer;
+      searchInput.addEventListener('input', function() {
+        var val = this.value.trim();
+        searchClear.style.display = val ? 'block' : 'none';
+
+        if (!val) {
+          hideSearchResults();
+          return;
+        }
+
+        clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(function() { doSearch(val); }, 200);
+      });
+
+      // 清空按钮
+      searchClear.addEventListener('click', function() {
+        searchInput.value = '';
+        searchClear.style.display = 'none';
+        searchInput.focus();
+        hideSearchResults();
+      });
+
+      // 点击遮罩关闭
+      searchOverlay.addEventListener('click', hideSearchResults);
+
+      // ESC 关闭
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') hideSearchResults();
+      });
+
+      function doSearch(query) {
+        if (!searchIndexLoaded) return;
+
+        var kw = query.toLowerCase();
+        var results = [];
+
+        for (var i = 0; i < allArticles.length; i++) {
+          var a = allArticles[i];
+          if (a.title.toLowerCase().indexOf(kw) !== -1 ||
+              (a.description && a.description.toLowerCase().indexOf(kw) !== -1)) {
+            results.push(a);
+            if (results.length >= 30) break; // 最多显示30条
+          }
+        }
+
+        if (results.length === 0) {
+          searchResults.style.display = 'none';
+          searchOverlay.style.display = 'block';
+          newsList.style.display = 'none';
+          categoryNav.style.display = 'none';
+          statsBar.style.display = 'none';
+          searchEmpty.style.display = '';
+          if (noNewsEmpty) noNewsEmpty.style.display = 'none';
+          return;
+        }
+
+        searchEmpty.style.display = 'none';
+        if (noNewsEmpty) noNewsEmpty.style.display = 'none';
+        newsList.style.display = 'none';
+        categoryNav.style.display = 'none';
+        statsBar.style.display = 'none';
+
+        var html = '';
+        var catColors = { ai: '#c4b5fd', tech: '#5eead4', finance: '#5eeab0', car: '#fbbf24' };
+        var catLabels = { ai: '🤖 AI', tech: '💻 科技', finance: '📈 财经', car: '🚗 汽车' };
+
+        for (var j = 0; j < results.length; j++) {
+          var r = results[j];
+          var color = catColors[r.category] || catColors.tech;
+          var label = catLabels[r.category] || catLabels.tech;
+          var desc = r.description ? r.description.slice(0, 100) : '';
+
+          html += '<div class="search-result-item" data-category="' + r.category + '">' +
+            '<div class="sr-meta">' +
+              '<span class="category-tag" style="background:' + color + '18;color:' + color + '">' + label + '</span>' +
+              '<span class="source-tag">' + r.sourceLabel + '</span>' +
+              '<span class="sr-date">' + r.date + '</span>' +
+            '</div>' +
+            '<h3 class="sr-title"><a href="' + r.link + '" target="_blank" rel="noopener">' + highlightMatch(r.title, query) + '</a></h3>' +
+            (desc ? '<p class="sr-desc">' + highlightMatch(desc, query) + '</p>' : '') +
+          '</div>';
+        }
+
+        searchResults.innerHTML = html;
+        searchResults.style.display = '';
+        searchOverlay.style.display = 'block';
+      }
+
+      function highlightMatch(text, query) {
+        var i = text.toLowerCase().indexOf(query.toLowerCase());
+        if (i === -1) return text;
+        return text.slice(0, i) +
+          '<mark class="search-highlight">' + text.slice(i, i + query.length) + '</mark>' +
+          text.slice(i + query.length);
+      }
+
+      function hideSearchResults() {
+        searchResults.style.display = 'none';
+        searchOverlay.style.display = 'none';
+        newsList.style.display = '';
+        categoryNav.style.display = '';
+        statsBar.style.display = '';
+        searchEmpty.style.display = 'none';
+        if (noNewsEmpty) noNewsEmpty.style.display = '';
+      }
+    })();
+  </script>
+</body>
+</html>
